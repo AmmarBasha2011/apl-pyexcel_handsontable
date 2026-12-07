@@ -1,0 +1,20 @@
+{
+  "name": "pyexcel_handsontable",
+  "package": "pyexcel-handsontable",
+  "version": "1.0.0",
+  "title": "مكتبة pyexcel_handsontable — مكتبة pyexcel_handsontable للغة APL للغة APL",
+  "description": "مكتبة pyexcel_handsontable للغة APL. كلمات عربية للغة APL تلف حزمة pyexcel_handsontable.",
+  "entry": "pyexcel_handsontable_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyexcel-handsontable"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyexcel_handsontable"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyexcel_handsontable"
+}
